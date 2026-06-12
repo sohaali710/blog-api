@@ -5,6 +5,7 @@ import { AppService } from './app.service';
 import { UserModule } from './user/user.module';
 import { MongoModule } from './database/mongo/mongo.module';
 import * as Joi from 'joi';
+import { PostsModule } from './post/post.module';
 
 @Module({
   imports: [
@@ -25,6 +26,7 @@ import * as Joi from 'joi';
 
     MongoModule,
     UserModule,
+    PostsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
